@@ -51,19 +51,19 @@ export const members = {
   'fnt71v': {
     name: 'Erika W.',
     role: 'Teaching Assistant',
-    period: 'Fall 2026',
+    period: 'Fall 2026 – Spring 2027',
     message: 'Can I have some points back for my topology because my subnet box is pink?',
   },
   '847cg1': {
     name: 'Rowan S.',
     role: 'Teaching Assistant (Professional Carry)',
-    period: 'Spring 2026',
+    period: 'Spring 2026 - Fall 2026',
     message: 'The legend who took 23 credits in one semester and whos also on Vasus hit list forever',
   },
   'shksxj': {
     name: 'Tyler L.',
     role: 'Teaching Assistant',
-    period: 'Fall 2026',
+    period: 'Fall 2026 – Spring 2027',
     message: 'Can you build a home lab in Minecraft?',
   },
   '9kjnbd': {
