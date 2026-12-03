@@ -89,15 +89,15 @@ function CdArtifact() {
   )
 }
 
-function HistoryFile({ revealed }) {
+function ArchiveLinkCard({ href, title, caption, icon, revealed }) {
   return (
-    <a className="history-file" data-revealed={revealed} href={HISTORY_URL}>
-      <span className="history-file-icon" aria-hidden="true" />
-      <span className="history-file-copy">
-        <strong>UBNetDef History</strong>
-        <span>2008–2026 · Open timeline</span>
+    <a className="archive-card" data-revealed={revealed} href={href}>
+      <span className={`archive-card-icon archive-card-icon--${icon}`} aria-hidden="true" />
+      <span className="archive-card-copy">
+        <strong>{title}</strong>
+        <span>{caption}</span>
       </span>
-      <span className="history-file-arrow" aria-hidden="true">→</span>
+      <span className="archive-card-arrow" aria-hidden="true">→</span>
     </a>
   )
 }
@@ -129,7 +129,12 @@ function MemberArchive({ id, member }) {
         <CdArtifact />
 
         <p className="archive-message"><q>{member.message}</q></p>
-        <HistoryFile />
+        <ArchiveLinkCard
+          href={import.meta.env.BASE_URL}
+          title="Explore the Archives"
+          caption="Visit the homepage"
+          icon="magnifier"
+        />
 
         <footer className="archive-footer">
           <span>END OF RECORD</span>
@@ -159,7 +164,13 @@ function HistoryArchiveEntry() {
         </div>
         <ArchiveProgress progress={progress} label="Loading UBNetDef history" />
       </div>
-      <HistoryFile revealed={historyReady} />
+      <ArchiveLinkCard
+        href={HISTORY_URL}
+        title="UBNetDef History"
+        caption="2008–2026 · Open timeline"
+        icon="file"
+        revealed={historyReady}
+      />
     </div>
   )
 }
